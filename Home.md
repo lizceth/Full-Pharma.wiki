@@ -33,3 +33,7 @@
  * Backend Python - Django Rest
  * FrontEnd - Angular
  * DB - MySQL
+
+# AUTORES
+ * Shiane Lizceth Farfan Vergara
+ * Gerson Vladimir Chahuares Ari
