@@ -14,6 +14,7 @@
 
 
 ##Modulo3: Atención
+
  6. - Registro de clientes
  7. - Registro de ventas
  8. - Facturación
